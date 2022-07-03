@@ -160,7 +160,8 @@ member | electric_bike | 1265775 | 22%
 
 ![image](https://user-images.githubusercontent.com/47613144/177025970-978ffb90-5e5a-486f-ac07-0ae85bba7988.png)
 
-![image](https://user-images.githubusercontent.com/47613144/177025996-02f392da-9933-4e37-9228-5c35ee1833d1.png)
+![image](https://user-images.githubusercontent.com/47613144/177026085-c97bf0a2-ae3b-45c4-aade-54573b54dc01.png)
+
 
 
 
