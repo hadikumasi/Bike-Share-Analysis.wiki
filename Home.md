@@ -1,6 +1,6 @@
 Welcome to the Bike-Share-Analysis wiki!
 
-![image](https://user-images.githubusercontent.com/47613144/177023572-8f2dc8cc-327e-4636-8f01-b315fb146bca.png)
+![image](https://user-images.githubusercontent.com/47613144/177026193-afca63b3-0e71-44d6-9cd4-c85ee53d8c74.png)
 
 ![image](https://user-images.githubusercontent.com/47613144/177023580-c2e0d7b6-90ec-4b23-8a71-b6a10d018763.png)
 
@@ -162,6 +162,7 @@ member | electric_bike | 1265775 | 22%
 
 ![image](https://user-images.githubusercontent.com/47613144/177026085-c97bf0a2-ae3b-45c4-aade-54573b54dc01.png)
 
+![image](https://user-images.githubusercontent.com/47613144/177026288-576a87a4-8fd6-4e95-bd59-4fe393926522.png)
 
 
 
