@@ -12,11 +12,11 @@ Welcome to the Bike-Share-Analysis wiki!
 
 ![image](https://user-images.githubusercontent.com/47613144/177023597-5b1f680a-12c6-4fed-9ab5-be2d1d2ff042.png)
 
-![image](https://user-images.githubusercontent.com/47613144/177023602-d026d6cb-34c1-4a31-8bca-a7054646a23f.png)
+![image](https://user-images.githubusercontent.com/47613144/177026954-f18e6680-6413-4d8d-9fe9-b1d418a4ba50.png)
 
-![image](https://user-images.githubusercontent.com/47613144/177023604-afa0a799-4a20-485a-8a23-0371a0fb2f70.png)
+![image](https://user-images.githubusercontent.com/47613144/177026811-2623212f-9c82-4ca8-814a-d7fa43de4070.png)
 
-![image](https://user-images.githubusercontent.com/47613144/177023745-28136f4f-e626-4b68-a75c-09d84c62af21.png)
+![image](https://user-images.githubusercontent.com/47613144/177026815-087cb7fc-44e4-4977-b7c5-c976f750a31b.png)
 
 ![image](https://user-images.githubusercontent.com/47613144/177025750-6ace5360-47f8-4ff7-800e-fec3029212d6.png)
 
